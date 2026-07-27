@@ -109,7 +109,7 @@ export default function PlayerPage() {
             <Image
               className="!w-24 !h-24 rounded-full"
               src={resolveMediaUrl(player.photoUrl)}
-              alt={player.fullName}
+              alt={player.fullName ?? "Player logo"}
             />
           ) : (
             <UserOutlined />

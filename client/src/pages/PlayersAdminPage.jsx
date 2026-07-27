@@ -132,7 +132,7 @@ function PlayersTab() {
 
   const columns = [
     {
-      title: "სრული სახელი",
+      title: "მოთამაშე",
       dataIndex: "fullName",
       render: (_, player) => (
         <Space>

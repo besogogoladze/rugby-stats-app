@@ -103,7 +103,7 @@ export default function TeamPage() {
             <Image
               className="!w-24 !h-24 rounded-full"
               src={resolveMediaUrl(team.logoUrl)}
-              alt={team.name}
+              alt={team.name ?? "Team logo"}
             />
           ) : (
             <UserOutlined />

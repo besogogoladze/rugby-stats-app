@@ -19,10 +19,7 @@ export default function HomePage() {
       dataIndex: "name",
       render: (name, team) => (
         <Space>
-          <Avatar
-            size={100}
-            src={resolveMediaUrl(team.logoUrl)}
-          />
+          <Avatar size={100} src={resolveMediaUrl(team.logoUrl)} />
           <span className="font-medium text-black">{name}</span>
         </Space>
       ),
@@ -34,14 +31,11 @@ export default function HomePage() {
 
   const playerColumns = [
     {
-      title: "სრული სახელი",
+      title: "მოთამაშე",
       dataIndex: "fullName",
       render: (_, player) => (
         <Space>
-          <Avatar
-            size={100}
-            src={resolveMediaUrl(player.photoUrl)}
-          />
+          <Avatar size={100} src={resolveMediaUrl(player.photoUrl)} />
           <span className="font-medium text-black">{player.fullName}</span>
         </Space>
       ),
@@ -83,7 +77,11 @@ export default function HomePage() {
       />
 
       <Card title="დაათვალიერეთ მოთამაშეები გუნდის მიხედვით">
+        <label htmlFor="team-select" className="mb-1 block text-sm font-medium">
+          გუნდი
+        </label>
         <Select
+          id="team-select"
           allowClear
           showSearch
           placeholder="აირჩიეთ გუნდი"
