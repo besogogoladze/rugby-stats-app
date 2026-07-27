@@ -17,3 +17,17 @@ img {
   max-width: 100%;
   object-fit: contain !important;
 }
+
+@media (max-width: 768px) {
+  input,
+  textarea,
+  select,
+  .ant-input,
+  .ant-input-affix-wrapper input,
+  .ant-picker-input input,
+  .ant-select-selector,
+  .ant-input-number-input,
+  .ant-select-selection-search-input {
+    font-size: 16px !important;
+  }
+}
