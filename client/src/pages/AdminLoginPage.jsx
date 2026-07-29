@@ -223,6 +223,7 @@ export default function AdminLoginPage() {
             <Form layout="vertical" onFinish={handleVerify}>
               <Form.Item
                 name="providedCode"
+                normalize={(value) => value?.replace(/\D/g, "")}
                 rules={[
                   { required: true, message: "შეიყვანეთ კოდი" },
                   { len: 6, message: "კოდი უნდა შედგებოდეს 6 ციფრისგან" },
@@ -230,7 +231,9 @@ export default function AdminLoginPage() {
                 className="flex justify-center"
               >
                 <Input.OTP
+                  inputMode="numeric"
                   length={6}
+                  pattern="[0-9]*"
                   formatter={(str) => str.replace(/\D/g, "")}
                 />
               </Form.Item>
